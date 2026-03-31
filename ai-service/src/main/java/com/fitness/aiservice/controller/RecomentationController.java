@@ -22,7 +22,7 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 
 @RestController
-@RequestMapping("/api/v1/recomentations")
+@RequestMapping("/api/v1/recommendations")
 @RequiredArgsConstructor
 @Slf4j
 public class RecomentationController {
